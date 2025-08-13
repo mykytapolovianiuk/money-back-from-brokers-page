@@ -1,0 +1,147 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Veritas Refund — Funds Recovery from Brokers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand">
+      <svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="14" stroke="#1F6FEB" stroke-width="2"/><path d="M9 17l4 4 10-10" stroke="#0EA5E9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Veritas Refund
+    </div>
+    <nav>
+      <a class="nav__link" href="#about">About</a>
+      <a class="nav__link" href="#process">Process</a>
+      <a class="nav__link" href="#faq">FAQ</a>
+      <a class="nav__link" href="#guide">Guide</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="quiz">
+  <div class="wrap grid">
+    <div>
+      <h1>Recover funds from dishonest brokers — <span>quickly and by procedure</span></h1>
+      <p class="lead">Check your email in our database of victims and assess your chances of recovery. We make no empty promises — only a real action plan.</p>
+      <div class="badges">
+        <div class="badge">Law Firm</div><div class="badge">EU / CIS</div><div class="badge">We work with banks</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="steps" id="ru-steps"></div>
+      <form id="ru-lead" novalidate>
+        <div class="q active" data-step="1">
+          <label>Email*</label>
+          <input name="email" type="email" required placeholder="name@mail.com"/>
+          <p class="small">We will check for matches and prepare a plan. By clicking next, you confirm your consent to the processing of data.</p>
+        </div>
+        <div class="q" data-step="2">
+          <label>Loss amount (currency)*</label>
+          <input name="amount" required placeholder="$1500 / €2000"/>
+        </div>
+        <div class="q" data-step="3">
+          <label>Broker/platform*</label>
+          <input name="broker" required placeholder="Platform name"/>
+        </div>
+        <div class="q" data-step="4">
+          <label>Deposit method*</label>
+          <select name="payment_method" required>
+            <option value="">Choose</option><option>Bank card</option><option>Bank transfer</option><option>Cryptocurrency</option><option>Other</option>
+          </select>
+        </div>
+        <div class="q" data-step="5">
+          <div style="display:grid;gap:10px;grid-template-columns:1fr 1fr">
+            <div><label>Country*</label><input name="country" required placeholder="USA / UK / other"/></div>
+            <div><label>Transaction period</label><input name="period" placeholder="March–May 2025"/></div>
+          </div>
+        </div>
+        <div class="q" data-step="6">
+          <label>What happened? (briefly)</label>
+          <textarea name="story" placeholder="Describe the situation"></textarea>
+          <div style="display:grid;gap:10px;grid-template-columns:1fr 1fr;margin-top:10px">
+            <div>
+              <label>First name*</label><input name="name" required placeholder="John"/>
+              <label>Last name*</label><input name="surname" required placeholder="Doe"/>
+            </div>
+            <div>
+              <label>Phone</label><input name="phone" placeholder="+1…"/>
+            </div>
+          </div>
+          <label class="consent"><input type="checkbox" name="consent" required/>
+            <span class="small">I consent to the processing of personal data and receiving emails regarding my case. You may request access/deletion by email.</span>
+          </label>
+        </div>
+        <div class="actions"><button type="button" class="btn outline" id="ru-back">Back</button><button type="button" class="btn" id="ru-next">Next</button></div>
+        <div id="ru-status" class="status"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap">
+    <h2>Why choose us</h2>
+    <div class="grid3">
+      <div class="item"><h3>Legal precision</h3><p class="small">Chargebacks, claims, complaints to regulators. No unrealistic promises.</p></div>
+      <div class="item"><h3>Transparent communication</h3><p class="small">We explain every step and gather evidence together with you.</p></div>
+      <div class="item"><h3>Europe and CIS</h3><p class="small">Experience in different jurisdictions and payment systems.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="process">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <div class="process">
+      <div class="step" data-n="1"><strong>Case check</strong><div class="small">Analysis of initial data and chances, strategy.</div></div>
+      <div class="step" data-n="2"><strong>Documents</strong><div class="small">Statements, complaints, evidence base.</div></div>
+      <div class="step" data-n="3"><strong>Communication</strong><div class="small">Dialogue with the bank/provider/platform.</div></div>
+      <div class="step" data-n="4"><strong>Payment only upon success</strong><div class="small">You only pay if we achieve a positive outcome in your case.</div>
+</div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Key indicators</h2>
+    <div class="kpis">
+      <div class="kpi"><strong>2–3 weeks</strong><span class="small">typical procedure time</span></div>
+      <div class="kpi"><strong>24/7</strong><span class="small">applications accepted</span></div>
+      <div class="kpi"><strong>EU / CIS</strong><span class="small">work with banks and PS</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="guide">
+  <div class="wrap">
+    <h2>Guide: what to do today</h2>
+    <div class="tips">
+      <div class="tip"><strong>1) Save correspondence</strong><div class="small">Screenshots of the account, emails, and chats. Save as PDF.</div></div>
+      <div class="tip"><strong>2) Payment statements</strong><div class="small">Request a receipt/statement from the bank/provider with MCC/ARN.</div></div>
+      <div class="tip"><strong>3) Block new debits</strong><div class="small">Disable auto-payments, change cards/passwords.</div></div>
+      <div class="tip"><strong>4) Timeline</strong><div class="small">Create a table of dates/amounts/contact channels.</div></div>
+      <div class="tip"><strong>5) Complaint to support</strong><div class="small">Brief and factual. Record ticket numbers.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <h2>FAQ</h2>
+    <div class="faq">
+      <details><summary><strong>Do you guarantee a refund?</strong></summary><p>No. Honest assessment of chances and work according to procedure.</p></details>
+      <details><summary><strong>Timeframes?</strong></summary><p>Usually 2–3 weeks. Depends on jurisdiction, payment method, and evidence.</p></details>
+      <details><summary><strong>Cost?</strong></summary><p>Fixed fee for preparation + success fee if applicable. Estimate — per your case.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">© <span id="y-ru"></span> Veritas Refund.</div></footer>
+</main>
+</body></html>
