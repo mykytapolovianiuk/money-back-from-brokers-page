@@ -2,6 +2,8 @@
 
 A professional landing page for a funds recovery service that helps clients recover money from dishonest brokers and financial platforms.
 
+<img src="https://github.com/mykytapolovianiuk/money-back-from-brokers-page/blob/main/screencapture-localhost-63342-brockerProj-index-en-html-2025-08-14-14_33_23.png" alt="Veritas Refund Landing Page" width="100%" />
+
 ## 🎯 Overview
 
 Veritas Refund is a specialized law firm offering fund recovery services across EU and CIS regions. The website features a multi-step intake form that collects client information and assesses recovery chances through a structured questionnaire.
